@@ -14,7 +14,10 @@
       "dependencies": {},
       "package": "packages/rockport.blacklist-rematches.zip",
       "size": 413,
-      "sha256": "65f403945c6cb3b3d7c1ea5423ef8d46c822b6ee5db9c54661f1256f3fb549ce"
+      "sha256": "65f403945c6cb3b3d7c1ea5423ef8d46c822b6ee5db9c54661f1256f3fb549ce",
+      "conflicts": {
+        "local.blacklist-rematches": "*"
+      }
     },
     {
       "id": "rockport.cypress",
@@ -29,7 +32,10 @@
       "dependencies": {},
       "package": "packages/rockport.cypress.zip",
       "size": 4094213,
-      "sha256": "58977a47d56039ef609111d6a5d12c1a132aaf40840e5658ef834198f892f26d"
+      "sha256": "58977a47d56039ef609111d6a5d12c1a132aaf40840e5658ef834198f892f26d",
+      "conflicts": {
+        "local.rockport-cypress": "*"
+      }
     },
     {
       "id": "rockport.expanded-garage",
@@ -44,7 +50,10 @@
       "dependencies": {},
       "package": "packages/rockport.expanded-garage.zip",
       "size": 417,
-      "sha256": "1119037c0fb4be8443ade6fa5d17bb21dea9b64c9f2c8c8a29d4ddc7c5233b7f"
+      "sha256": "1119037c0fb4be8443ade6fa5d17bb21dea9b64c9f2c8c8a29d4ddc7c5233b7f",
+      "conflicts": {
+        "local.expanded-garage": "*"
+      }
     },
     {
       "id": "rockport.world-props",
@@ -59,7 +68,10 @@
       "dependencies": {},
       "package": "packages/rockport.world-props.zip",
       "size": 6859875,
-      "sha256": "3c9c2483e4bb3e58c2d301c089bac954a9f09825b461310adb7a10fa8fb76e14"
+      "sha256": "3c9c2483e4bb3e58c2d301c089bac954a9f09825b461310adb7a10fa8fb76e14",
+      "conflicts": {
+        "local.world-props": "*"
+      }
     }
   ]
 }
