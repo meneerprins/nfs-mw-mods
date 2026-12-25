@@ -1,0 +1,65 @@
+{
+  "format": 1,
+  "mods": [
+    {
+      "id": "rockport.blacklist-rematches",
+      "name": "Blacklist Rematches",
+      "version": "0.1.0",
+      "category": "gameplay",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "Race beaten Blacklist rivals again.",
+      "license": "CC0-1.0",
+      "dependencies": {},
+      "package": "packages/rockport.blacklist-rematches.zip",
+      "size": 413,
+      "sha256": "65f403945c6cb3b3d7c1ea5423ef8d46c822b6ee5db9c54661f1256f3fb549ce"
+    },
+    {
+      "id": "rockport.cypress",
+      "name": "Downtown Cypresses",
+      "version": "0.1.0",
+      "category": "world",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "Fuller cypress trees for downtown Rockport.",
+      "license": "CC0-1.0",
+      "dependencies": {},
+      "package": "packages/rockport.cypress.zip",
+      "size": 4094213,
+      "sha256": "58977a47d56039ef609111d6a5d12c1a132aaf40840e5658ef834198f892f26d"
+    },
+    {
+      "id": "rockport.expanded-garage",
+      "name": "Career Garage (25 Cars)",
+      "version": "0.1.0",
+      "category": "gameplay",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "Room for 25 cars in the career garage.",
+      "license": "CC0-1.0",
+      "dependencies": {},
+      "package": "packages/rockport.expanded-garage.zip",
+      "size": 417,
+      "sha256": "1119037c0fb4be8443ade6fa5d17bb21dea9b64c9f2c8c8a29d4ddc7c5233b7f"
+    },
+    {
+      "id": "rockport.world-props",
+      "name": "Roadside Props",
+      "version": "0.2.1",
+      "category": "world",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "Detailed traffic cones, hydrants, crash barrels and water barrels.",
+      "license": "CC0-1.0",
+      "dependencies": {},
+      "package": "packages/rockport.world-props.zip",
+      "size": 6859875,
+      "sha256": "3c9c2483e4bb3e58c2d301c089bac954a9f09825b461310adb7a10fa8fb76e14"
+    }
+  ]
+}
