@@ -2,9 +2,283 @@
   "format": 1,
   "mods": [
     {
+      "id": "palmont.cliffs",
+      "name": "Palmont Cliffs",
+      "version": "0.1.0",
+      "category": "textures",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "Sharper rock faces and slopes along Palmont roads.",
+      "license": "CC0-1.0 for our own work. The pieces of game data in it are not ours.",
+      "dependencies": {},
+      "size": 103626582,
+      "sha256": "e179cd18c394e28a009dddbeeee6135b30fd8b9b7a9a726ff1d95e826e91fe81",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "palmont.cliffs.zip"
+      },
+      "conflicts": {
+        "local.palmont-cliffs": "*"
+      },
+      "installs": {
+        "nfsc": {}
+      },
+      "requires": {
+        "features": [
+          "palmont"
+        ]
+      },
+      "preview": "previews/palmont.cliffs.jpg"
+    },
+    {
+      "id": "palmont.fences",
+      "name": "Palmont Fences and Hedges",
+      "version": "0.1.0",
+      "category": "world",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "New fences and hedges around Palmont.",
+      "license": "CC0-1.0",
+      "dependencies": {},
+      "size": 9930274,
+      "sha256": "da5dc80329d2de38e1089d0532d4173df93e635eabd3b865d1fc1b93c039d4e1",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "palmont.fences.zip"
+      },
+      "conflicts": {
+        "local.palmont-fences": "*"
+      },
+      "installs": {
+        "nfsc": {}
+      },
+      "requires": {
+        "features": [
+          "palmont"
+        ]
+      },
+      "preview": "previews/palmont.fences.jpg"
+    },
+    {
+      "id": "palmont.plants",
+      "name": "Palmont Plants",
+      "version": "0.1.0",
+      "category": "world",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "New palms, shrubs and flower beds along Palmont streets.",
+      "license": "CC0-1.0",
+      "dependencies": {},
+      "size": 19169189,
+      "sha256": "1c9d72fe3a05b62c3946c61b65b2e53a152002ed6353b9bcd6894132d9fb97cc",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "palmont.plants.zip"
+      },
+      "conflicts": {
+        "local.palmont-plants": "*"
+      },
+      "installs": {
+        "nfsc": {}
+      },
+      "requires": {
+        "features": [
+          "palmont"
+        ]
+      },
+      "preview": "previews/palmont.plants.jpg"
+    },
+    {
+      "id": "palmont.props",
+      "name": "Palmont Street Props",
+      "version": "0.1.0",
+      "category": "world",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "New trees, signs, barriers and street objects around Palmont.",
+      "license": "CC0-1.0 for our own work. The pieces of game data in it are not ours.",
+      "dependencies": {},
+      "size": 84040663,
+      "sha256": "500cce7d45e72ade8187a5b2ce63cd6d66ebdab5c07a73083cb192d3794eedaa",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "palmont.props.zip"
+      },
+      "conflicts": {
+        "local.palmont-props": "*"
+      },
+      "installs": {
+        "nfsc": {}
+      },
+      "requires": {
+        "features": [
+          "palmont"
+        ]
+      },
+      "preview": "previews/palmont.props.jpg"
+    },
+    {
+      "id": "palmont.roads",
+      "name": "Palmont Roads",
+      "version": "0.2.0",
+      "category": "textures",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "New surfaces for every road in Palmont.",
+      "license": "CC0-1.0",
+      "dependencies": {},
+      "size": 321395685,
+      "sha256": "76e106e27dac783437c21ec463a17ff2d37270ae44064ad82d54315b7be555f6",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "palmont.roads.zip"
+      },
+      "conflicts": {
+        "local.palmont-roads": "*"
+      },
+      "installs": {
+        "nfsc": {}
+      },
+      "requires": {
+        "features": [
+          "palmont"
+        ]
+      },
+      "preview": "previews/palmont.roads.jpg"
+    },
+    {
+      "id": "palmont.rocks",
+      "name": "Palmont Rocks and Stonework",
+      "version": "0.2.0",
+      "category": "world",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "New rocks beside the roads and new stone walls and fences in Palmont.",
+      "license": "CC0-1.0",
+      "dependencies": {},
+      "size": 3706084,
+      "sha256": "11e253077d4bf5385f4b9d0f1fb9eb2599ec7d0cf3606bf9c7582d9ab7e15b0f",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "palmont.rocks.zip"
+      },
+      "conflicts": {
+        "local.palmont-rocks": "*",
+        "local.palmont-stone": "*",
+        "palmont.stone": "*"
+      },
+      "installs": {
+        "nfsc": {}
+      },
+      "requires": {
+        "features": [
+          "palmont"
+        ]
+      },
+      "preview": "previews/palmont.rocks.jpg"
+    },
+    {
+      "id": "palmont.surfaces",
+      "name": "Palmont Wall Weathering",
+      "version": "0.1.0",
+      "category": "textures",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "Patches of wear on Palmont walls. Uses the pictures of Rockport Wall Weathering.",
+      "license": "CC0-1.0",
+      "dependencies": {
+        "rockport.walls": ">=0.1.0"
+      },
+      "size": 596924,
+      "sha256": "76245d59ed09c346923e67c8031da2da70af9876dc6372166aa0cac46ea9c947",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "palmont.surfaces.zip"
+      },
+      "conflicts": {
+        "local.palmont-surfaces": "*"
+      },
+      "installs": {
+        "nfsc": {}
+      },
+      "requires": {
+        "features": [
+          "palmont"
+        ]
+      },
+      "preview": "previews/palmont.surfaces.jpg"
+    },
+    {
+      "id": "palmont.walls",
+      "name": "Palmont Walls and Windows",
+      "version": "0.1.0",
+      "category": "textures",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "Sharper walls, windows and shop fronts in Palmont.",
+      "license": "CC0-1.0 for our own work. The pieces of game data in it are not ours.",
+      "dependencies": {},
+      "size": 97578352,
+      "sha256": "d88b3cdd51fed46fb7fd6d0e2885e4c2260c4c7bf8e97c2efb28af4265a0d889",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "palmont.walls.zip"
+      },
+      "conflicts": {
+        "local.palmont-walls": "*"
+      },
+      "installs": {
+        "nfsc": {}
+      },
+      "requires": {
+        "features": [
+          "palmont"
+        ]
+      },
+      "preview": "previews/palmont.walls.jpg"
+    },
+    {
+      "id": "rockport.blacklist-hd",
+      "name": "HD Blacklist and Police Vinyls",
+      "version": "0.1.0",
+      "category": "cars",
+      "authors": [
+        "EA Black Box (original design)",
+        "meneerprins (redrawn)"
+      ],
+      "description": "Sharp versions of the vinyls on the Blacklist cars and of the badges, stripes and lettering on the original police cars and helicopter.",
+      "license": "No licence of ours. Original design by EA Black Box / Electronic Arts, redrawn for this remake.",
+      "dependencies": {},
+      "size": 99226561,
+      "sha256": "08b0d6b95aecd74435b1e0d78f50ba31942e670a607026889ec826a8da2d344c",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.blacklist-hd.zip"
+      },
+      "conflicts": {
+        "local.blacklist-hd": "*",
+        "local.bmw-hero-hd": "*",
+        "local.bmw-window-uv": "*",
+        "local.razor-mustang-hd": "*",
+        "local.razor-panel-uv": "*",
+        "local.police-hd": "*",
+        "rockport.m3-gtr-vinyl": "*",
+        "rockport.razor-mustang-vinyl": "*"
+      },
+      "preview": "previews/rockport.blacklist-hd.jpg"
+    },
+    {
       "id": "rockport.blacklist-rematches",
       "name": "Blacklist Rematches",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "gameplay",
       "authors": [
         "meneerprins"
@@ -12,17 +286,43 @@
       "description": "Race beaten Blacklist rivals again.",
       "license": "CC0-1.0",
       "dependencies": {},
-      "package": "packages/rockport.blacklist-rematches.zip",
-      "size": 413,
-      "sha256": "65f403945c6cb3b3d7c1ea5423ef8d46c822b6ee5db9c54661f1256f3fb549ce",
+      "size": 400814,
+      "sha256": "9a4608fff4c6eb99ed4cc60465e267f54bdfb9e638cf955a9526270e676f075c",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.blacklist-rematches.zip"
+      },
       "conflicts": {
         "local.blacklist-rematches": "*"
-      }
+      },
+      "preview": "previews/rockport.blacklist-rematches.jpg"
+    },
+    {
+      "id": "rockport.curbside",
+      "name": "Curbside Props",
+      "version": "0.1.4",
+      "category": "world",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "New planters, vending machines and other sidewalk objects.",
+      "license": "CC0-1.0 for our own work. The pieces of game data in it are not ours.",
+      "dependencies": {},
+      "size": 11580036,
+      "sha256": "f68de99f6018fa738e1feb6c4ad7294200bfc7adb0687a3ec2362b2d7620cf91",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.curbside.zip"
+      },
+      "conflicts": {
+        "local.rockport-curbside": "*"
+      },
+      "preview": "previews/rockport.curbside.jpg"
     },
     {
       "id": "rockport.cypress",
-      "name": "Downtown Cypresses",
-      "version": "0.1.0",
+      "name": "Rockport Cypresses",
+      "version": "0.1.1",
       "category": "world",
       "authors": [
         "meneerprins"
@@ -30,17 +330,43 @@
       "description": "Fuller cypress trees for downtown Rockport.",
       "license": "CC0-1.0",
       "dependencies": {},
-      "package": "packages/rockport.cypress.zip",
-      "size": 4094213,
-      "sha256": "58977a47d56039ef609111d6a5d12c1a132aaf40840e5658ef834198f892f26d",
+      "size": 4553106,
+      "sha256": "5f9f6ff7ff0e3903ad791435825a7c5c7f009fcea5a079c94ae74b9775d5f5a2",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.cypress.zip"
+      },
       "conflicts": {
         "local.rockport-cypress": "*"
-      }
+      },
+      "preview": "previews/rockport.cypress.jpg"
+    },
+    {
+      "id": "rockport.estates",
+      "name": "Estate Walls and Fences",
+      "version": "0.2.1",
+      "category": "world",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "New estate walls, timber fences and hoardings.",
+      "license": "CC0-1.0 for our own work. The pieces of game data in it are not ours.",
+      "dependencies": {},
+      "size": 29797877,
+      "sha256": "3215bd8928c93718ffc692838844f598cb03437c0332f794a31d1310fdf865ad",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.estates.zip"
+      },
+      "conflicts": {
+        "local.rockport-estates": "*"
+      },
+      "preview": "previews/rockport.estates.jpg"
     },
     {
       "id": "rockport.expanded-garage",
-      "name": "Career Garage (25 Cars)",
-      "version": "0.1.0",
+      "name": "25-Car Career Garage",
+      "version": "0.1.1",
       "category": "gameplay",
       "authors": [
         "meneerprins"
@@ -48,17 +374,793 @@
       "description": "Room for 25 cars in the career garage.",
       "license": "CC0-1.0",
       "dependencies": {},
-      "package": "packages/rockport.expanded-garage.zip",
-      "size": 417,
-      "sha256": "1119037c0fb4be8443ade6fa5d17bb21dea9b64c9f2c8c8a29d4ddc7c5233b7f",
+      "size": 421932,
+      "sha256": "56d09d1936bea635cba6851fb37d9f3e22b6aa7ac88c1df32bbfe9314fec0305",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.expanded-garage.zip"
+      },
       "conflicts": {
         "local.expanded-garage": "*"
-      }
+      },
+      "preview": "previews/rockport.expanded-garage.jpg"
+    },
+    {
+      "id": "rockport.fences",
+      "name": "Rockport Fences and Tunnels",
+      "version": "0.2.1",
+      "category": "world",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "New railings, boundary walls and tunnel details.",
+      "license": "CC0-1.0 for our own work. The pieces of game data in it are not ours.",
+      "dependencies": {},
+      "size": 17898706,
+      "sha256": "cd357566c78bbe9efcc56193912a20e97732f9ada909b987f63624ef3e7e3815",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.fences.zip"
+      },
+      "conflicts": {
+        "local.rockport-fences": "*"
+      },
+      "preview": "previews/rockport.fences.jpg"
+    },
+    {
+      "id": "rockport.finish-lab",
+      "name": "Finish Lab",
+      "version": "0.1.0",
+      "category": "cars",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "Choose your own paint and vinyl finishes in the garage.",
+      "license": "CC0-1.0",
+      "dependencies": {},
+      "size": 478722,
+      "sha256": "6ae6379fe3906f528b5dc260725339df493704b297c1270e5e0ecf535d236ad1",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.finish-lab.zip"
+      },
+      "conflicts": {
+        "local.finish-lab": "*"
+      },
+      "preview": "previews/rockport.finish-lab.jpg"
+    },
+    {
+      "id": "rockport.freeway",
+      "name": "Freeway Structures",
+      "version": "0.2.1",
+      "category": "world",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "New freeway walls, overhead frames and masts.",
+      "license": "CC0-1.0 for our own work. The pieces of game data in it are not ours.",
+      "dependencies": {},
+      "size": 12130696,
+      "sha256": "cc77f540c2c84d62ad1ca4fb96cd316b486960fe9c0ccc18441a0f796043dd5c",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.freeway.zip"
+      },
+      "conflicts": {
+        "local.rockport-freeway": "*"
+      },
+      "preview": "previews/rockport.freeway.jpg"
+    },
+    {
+      "id": "rockport.freight",
+      "name": "Warehouse Freight",
+      "version": "0.1.0",
+      "category": "world",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "New stacked goods, tires and drums at industrial sites.",
+      "license": "CC0-1.0",
+      "dependencies": {},
+      "size": 11076533,
+      "sha256": "83c2a72cad6014d71e7ec292622d0a87ce19fbd4335d863dcecff1729acdfb2b",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.freight.zip"
+      },
+      "conflicts": {
+        "local.rockport-freight": "*"
+      },
+      "preview": "previews/rockport.freight.jpg"
+    },
+    {
+      "id": "rockport.furniture",
+      "name": "Rockport Street Furniture",
+      "version": "0.1.3",
+      "category": "world",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "New benches, bins, phone booths and parking meters.",
+      "license": "CC0-1.0 for our own work. The pieces of game data in it are not ours.",
+      "dependencies": {},
+      "size": 7902448,
+      "sha256": "fe2785d538568aa57889d783ecdbfeaac7cb3e7ace69a53ce52731ff030f35f2",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.furniture.zip"
+      },
+      "conflicts": {
+        "local.rockport-furniture": "*"
+      },
+      "preview": "previews/rockport.furniture.jpg"
+    },
+    {
+      "id": "rockport.harbor",
+      "name": "Harbor Scenery",
+      "version": "0.1.3",
+      "category": "world",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "New towers and street objects around the harbor.",
+      "license": "CC0-1.0 for our own work. The pieces of game data in it are not ours.",
+      "dependencies": {},
+      "size": 21686212,
+      "sha256": "58b6673eedba3a7a89513da5ad5c3b2069ce05b2b661b3eb2f7c8290f869b920",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.harbor.zip"
+      },
+      "conflicts": {
+        "local.rockport-harbor": "*"
+      },
+      "preview": "previews/rockport.harbor.jpg"
+    },
+    {
+      "id": "rockport.hedgerows",
+      "name": "Hedges and Windbreaks",
+      "version": "0.1.0",
+      "category": "world",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "New hedges, windbreaks and bare trees.",
+      "license": "CC0-1.0",
+      "dependencies": {},
+      "size": 34235123,
+      "sha256": "cf3b20b870cb7e072c8dbb34ae2b85335d56b595f15fef6e44f8a156a9963b7f",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.hedgerows.zip"
+      },
+      "conflicts": {
+        "local.rockport-hedgerows": "*"
+      },
+      "preview": "previews/rockport.hedgerows.jpg"
+    },
+    {
+      "id": "rockport.ironwork",
+      "name": "Bridge and Prison Details",
+      "version": "0.2.0",
+      "category": "world",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "New bridges, pipe crossings, pennants and prison walls.",
+      "license": "CC0-1.0 for our own work. The pieces of game data in it are not ours.",
+      "dependencies": {},
+      "size": 14582704,
+      "sha256": "5ea93225306dfa213a1a90e99cfa8cb8290dc2e4845d8bf5344572d66bba58e7",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.ironwork.zip"
+      },
+      "conflicts": {
+        "local.rockport-ironwork": "*"
+      },
+      "preview": "previews/rockport.ironwork.jpg"
+    },
+    {
+      "id": "rockport.odds",
+      "name": "Yard and Roadside Props",
+      "version": "0.1.1",
+      "category": "world",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "New small objects in yards and along the roads.",
+      "license": "CC0-1.0 for our own work. The pieces of game data in it are not ours.",
+      "dependencies": {},
+      "size": 22201817,
+      "sha256": "2c89ea81ecb9dd0af5f51b1f2e7ac57a4cc79f41cfe8082702cc1cb76f4be4fb",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.odds.zip"
+      },
+      "conflicts": {
+        "local.rockport-odds": "*"
+      },
+      "preview": "previews/rockport.odds.jpg"
+    },
+    {
+      "id": "rockport.plazas",
+      "name": "Toll Plazas and Trees",
+      "version": "0.3.0",
+      "category": "world",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "New toll plazas with matching broken pieces for the booths, poplars and tall cedars.",
+      "license": "CC0-1.0",
+      "dependencies": {},
+      "size": 8968207,
+      "sha256": "f0e2fa4b5d87e9dedb21ea3e8e8bca6efabd398b74510115d7a7aae80c3ded82",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.plazas.zip"
+      },
+      "conflicts": {
+        "local.rockport-plazas": "*",
+        "local.rockport-tollparts": "*",
+        "rockport.tollparts": "*"
+      },
+      "preview": "previews/rockport.plazas.jpg"
+    },
+    {
+      "id": "rockport.police-helicopter",
+      "name": "Rockport Police Helicopter",
+      "version": "0.1.0",
+      "category": "police",
+      "authors": [
+        "[SoSi] Benny",
+        "[SoSi] Fuchsi",
+        "[SoSi] BLM",
+        "meneerprins (conversion)"
+      ],
+      "description": "A new helicopter in pursuits.",
+      "license": "No licence of ours. Model by the SoSi group, converted for this remake.",
+      "dependencies": {},
+      "size": 4769221,
+      "sha256": "c813dd4899b5ce5f949e650d672ab38de312ad94d77fe4754669bfb4b68b36f6",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.police-helicopter.zip"
+      },
+      "conflicts": {
+        "local.police-helicopter": "*"
+      },
+      "preview": "previews/rockport.police-helicopter.jpg"
+    },
+    {
+      "id": "rockport.pursuit-cars",
+      "name": "Detailed Pursuit Cars",
+      "version": "0.2.0",
+      "category": "police",
+      "authors": [
+        "EA Black Box (original models)",
+        "meneerprins (rework)"
+      ],
+      "description": "More detailed GTO and Corvette police cars for patrol and undercover units at higher heat, with sharp police markings.",
+      "license": "No licence of ours. Original car models by EA Black Box, reworked for this remake.",
+      "dependencies": {},
+      "size": 21398120,
+      "sha256": "8ff6f296428933477e0ccebf81a3c5168967220be2e2d82c02bd536510787b41",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.pursuit-cars.zip"
+      },
+      "conflicts": {
+        "local.pursuit-police": "*",
+        "local.police-hd": "*"
+      },
+      "preview": "previews/rockport.pursuit-cars.jpg"
+    },
+    {
+      "id": "rockport.race-barriers",
+      "name": "Neon Race Barriers",
+      "version": "0.1.1",
+      "category": "world",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "Glowing neon barriers along a race route.",
+      "license": "CC0-1.0 for our own work. The pieces of game data in it are not ours.",
+      "dependencies": {},
+      "size": 1496944,
+      "sha256": "9abeb2a59bf647cb0d6dbfc1f5d5cffd7d625234de13ed1540ad0591fc6f9c57",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.race-barriers.zip"
+      },
+      "conflicts": {
+        "local.race-barriers": "*"
+      },
+      "preview": "previews/rockport.race-barriers.jpg"
+    },
+    {
+      "id": "rockport.rails",
+      "name": "Roadside Barriers",
+      "version": "0.2.0",
+      "category": "world",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "New guard rails and concrete barriers along the roads.",
+      "license": "CC0-1.0",
+      "dependencies": {},
+      "size": 18027636,
+      "sha256": "fef74041b61c39d8ff2f240ed9233188bee85ecfb086b8709d9ecf38693d3ec2",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.rails.zip"
+      },
+      "conflicts": {
+        "local.rockport-rails": "*"
+      },
+      "preview": "previews/rockport.rails.jpg"
+    },
+    {
+      "id": "rockport.redwoods",
+      "name": "Redwoods and Street Trees",
+      "version": "0.1.0",
+      "category": "world",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "New redwoods and street trees.",
+      "license": "CC0-1.0",
+      "dependencies": {},
+      "size": 6580783,
+      "sha256": "e694f3b96de131a06953637d1946e34dfacaaae043183e6deb632f81cc1ab8c7",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.redwoods.zip"
+      },
+      "conflicts": {
+        "local.rockport-redwoods": "*"
+      },
+      "preview": "previews/rockport.redwoods.jpg"
+    },
+    {
+      "id": "rockport.roads",
+      "name": "Rockport Roads",
+      "version": "0.2.0",
+      "category": "textures",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "New surfaces for every Rockport road, with worn paint, cracks and road studs.",
+      "license": "CC0-1.0",
+      "dependencies": {},
+      "size": 522667615,
+      "sha256": "836ed93044d7853f91efe1082c1bce75385c5d4e4bf66bd84a4f0af1c22c1130",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.roads.zip"
+      },
+      "conflicts": {
+        "local.zz-road-pilot-c": "*"
+      },
+      "preview": "previews/rockport.roads.jpg"
+    },
+    {
+      "id": "rockport.rooftops",
+      "name": "Rooftops and Rail Tanker",
+      "version": "0.1.0",
+      "category": "world",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "New rooftop structures and the tanker on the railway.",
+      "license": "CC0-1.0 for our own work. The pieces of game data in it are not ours.",
+      "dependencies": {},
+      "size": 11047397,
+      "sha256": "55aaacf47aa3c8ebf8ae424fc6cebced03450b57aad6d2eefadac0fdc0bdfd4b",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.rooftops.zip"
+      },
+      "conflicts": {
+        "local.rockport-rooftops": "*"
+      },
+      "preview": "previews/rockport.rooftops.jpg"
+    },
+    {
+      "id": "rockport.shelters",
+      "name": "Bus Shelters and Plaza Lights",
+      "version": "0.1.2",
+      "category": "world",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "New bus shelters, plaza lamps and lane signals.",
+      "license": "CC0-1.0 for our own work. The pieces of game data in it are not ours.",
+      "dependencies": {},
+      "size": 9009295,
+      "sha256": "163cd821b90317e1a4caf318b3ee79fe46534013781768d9788d4b63e81ed388",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.shelters.zip"
+      },
+      "conflicts": {
+        "local.rockport-shelters": "*"
+      },
+      "preview": "previews/rockport.shelters.jpg"
+    },
+    {
+      "id": "rockport.signals",
+      "name": "Traffic Lights and Poles",
+      "version": "0.2.1",
+      "category": "world",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "New traffic lights and breakaway poles.",
+      "license": "CC0-1.0",
+      "dependencies": {},
+      "size": 3175045,
+      "sha256": "20ebb33631add6e9734921008fd25ab0ea357d3d113309cfc7e603a3dbee129d",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.signals.zip"
+      },
+      "conflicts": {
+        "local.rockport-signals": "*"
+      },
+      "preview": "previews/rockport.signals.jpg"
+    },
+    {
+      "id": "rockport.signs",
+      "name": "Rockport Road Signs",
+      "version": "0.1.2",
+      "category": "world",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "New road signs with posts and thickness.",
+      "license": "CC0-1.0 for our own work. The pieces of game data in it are not ours.",
+      "dependencies": {},
+      "size": 6289364,
+      "sha256": "434473facdca0522311602e20eb52f2bcdf656ed5e3ed10a3d5942a0ee067498",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.signs.zip"
+      },
+      "conflicts": {
+        "local.rockport-signs": "*"
+      },
+      "preview": "previews/rockport.signs.jpg"
+    },
+    {
+      "id": "rockport.small-fixes",
+      "name": "Small Fixes",
+      "version": "0.2.0",
+      "category": "world",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "Small touch-ups of the original game: light under bridges that were pure black, and even red rear lights on the Golf GTI.",
+      "license": "CC0-1.0 for our own work. The pieces of game data in it are not ours.",
+      "dependencies": {},
+      "size": 719478,
+      "sha256": "ba1702cd1a3a4bf545793b50656cd637c65cb1b1a8266759add5a5fd5fe2be57",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.small-fixes.zip"
+      },
+      "conflicts": {
+        "local.small-fixes": "*",
+        "local.gti-lamps": "*",
+        "rockport.gti-lamps": "*"
+      },
+      "preview": "previews/rockport.small-fixes.jpg"
+    },
+    {
+      "id": "rockport.streetware",
+      "name": "Street Hardware",
+      "version": "0.1.0",
+      "category": "world",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "New mailboxes, news racks and other small street fixtures.",
+      "license": "CC0-1.0",
+      "dependencies": {},
+      "size": 7805759,
+      "sha256": "ed5f3d3620da004e1d0a91dc0fb2b54bbaa664722a5211e8666966a2c3b19234",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.streetware.zip"
+      },
+      "conflicts": {
+        "local.rockport-streetware": "*"
+      },
+      "preview": "previews/rockport.streetware.jpg"
+    },
+    {
+      "id": "rockport.structures",
+      "name": "Overpasses and Towers",
+      "version": "0.2.1",
+      "category": "world",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "New overpasses, lattice towers, stadium walls and tunnel fans.",
+      "license": "CC0-1.0 for our own work. The pieces of game data in it are not ours.",
+      "dependencies": {},
+      "size": 14471327,
+      "sha256": "6e4bfb2a4c6d22f4d37430f4ae85fe2474ad09ae72fa8e65fe39374568552715",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.structures.zip"
+      },
+      "conflicts": {
+        "local.rockport-structures": "*"
+      },
+      "preview": "previews/rockport.structures.jpg"
+    },
+    {
+      "id": "rockport.thickets",
+      "name": "Bushes and Tree Trunks",
+      "version": "0.1.0",
+      "category": "world",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "New forest thickets, low bushes and tree trunks.",
+      "license": "CC0-1.0",
+      "dependencies": {},
+      "size": 2237705,
+      "sha256": "33e60c78eb19342a1a34e12036a0f5c1653144d9f46c3e36266e26dc30ad9ed9",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.thickets.zip"
+      },
+      "conflicts": {
+        "local.rockport-thickets": "*"
+      },
+      "preview": "previews/rockport.thickets.jpg"
+    },
+    {
+      "id": "rockport.traffic",
+      "name": "Rockport Traffic and Police",
+      "version": "0.1.0",
+      "category": "traffic",
+      "authors": [
+        "Jazzycat",
+        "Luca's Moddingstube",
+        "dax443",
+        "meneerprins (conversion, trailers)"
+      ],
+      "description": "New models for all traffic: cars, vans, taxis, trucks, trailers and parked cars, with new patrol cars.",
+      "license": "No licence of ours. Models by Jazzycat and Luca's Moddingstube, converted for this remake.",
+      "dependencies": {},
+      "size": 519367516,
+      "sha256": "5ab1ef67f6854920876f5de4e9a52c16c7341630a19f64516c5232b894fad5a2",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.traffic.zip"
+      },
+      "conflicts": {
+        "local.aspire-delivery": "*",
+        "local.beetle-traffic": "*",
+        "local.c240-traffic": "*",
+        "local.camry-taxi-traffic": "*",
+        "local.caprice-traffic": "*",
+        "local.caravan-traffic": "*",
+        "local.explorer-traffic": "*",
+        "local.g35-traffic": "*",
+        "local.impala-traffic": "*",
+        "local.savana-news-traffic": "*",
+        "local.ram-traffic": "*",
+        "local.s60-traffic": "*",
+        "local.tow-traffic": "*",
+        "local.vandura-traffic": "*",
+        "local.volvo850-traffic": "*",
+        "local.semi-traffic": "*",
+        "local.semi-trailers": "*",
+        "local.parked-scenery": "*",
+        "local.fire-traffic": "*",
+        "local.impala-police": "*",
+        "local.impala-undercover": "*",
+        "local.jeep-police": "*",
+        "local.garbage-traffic": "*",
+        "local.dump-traffic": "*",
+        "local.mixer-traffic": "*"
+      },
+      "preview": "previews/rockport.traffic.jpg"
+    },
+    {
+      "id": "rockport.traffic-more",
+      "name": "More Traffic Cars",
+      "version": "0.1.0",
+      "category": "traffic",
+      "authors": [
+        "Jazzycat",
+        "meneerprins (conversion)"
+      ],
+      "description": "Adds twelve more models to Rockport Traffic and Police, from a Honda CR-V to a Lincoln Town Car.",
+      "license": "No licence of ours. Models by Jazzycat, converted for this remake.",
+      "dependencies": {
+        "rockport.traffic": ">=0.1.0"
+      },
+      "size": 193073562,
+      "sha256": "fd5005cb771828cc6f14504e838b792e2a51792b11c8095fd54c0893d8788360",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.traffic-more.zip"
+      },
+      "conflicts": {
+        "local.traffic-variety": "*",
+        "local.sedan-variety": "*"
+      },
+      "preview": "previews/rockport.traffic-more.jpg"
+    },
+    {
+      "id": "rockport.upscaled-hud",
+      "name": "Upscaled HUD",
+      "version": "0.1.0",
+      "category": "interface",
+      "authors": [
+        "LunicAura106"
+      ],
+      "description": "Sharper gauges, menus, rival portraits and English lettering in the Original interface.",
+      "license": "No licence of ours. Pictures by LunicAura106, packaged for this remake.",
+      "dependencies": {},
+      "size": 175112489,
+      "sha256": "627c707a4af0d2b4f3de8e2076cb2f2388a3d5218026d495c3ae8a83f4c85180",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.upscaled-hud.zip"
+      },
+      "conflicts": {
+        "local.upscaled-hud": "*"
+      },
+      "preview": "previews/rockport.upscaled-hud.jpg"
+    },
+    {
+      "id": "rockport.upscaled-maps",
+      "name": "Upscaled Maps",
+      "version": "0.1.0",
+      "category": "interface",
+      "authors": [
+        "LunicAura106"
+      ],
+      "description": "Sharper city map, minimap and race maps in the Original interface.",
+      "license": "No licence of ours. Pictures by LunicAura106, packaged for this remake.",
+      "dependencies": {},
+      "size": 329796283,
+      "sha256": "a8472d33c7751bf47d37d996720e140e5ca38c9ac8f7bee60f71780a9fda5ec5",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.upscaled-maps.zip"
+      },
+      "conflicts": {
+        "local.upscaled-hud": "*"
+      },
+      "preview": "previews/rockport.upscaled-maps.jpg"
+    },
+    {
+      "id": "rockport.valley",
+      "name": "Rockport Valley Scenery",
+      "version": "0.1.0",
+      "category": "world",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "New hills, picnic tables, drums and the police gate.",
+      "license": "CC0-1.0",
+      "dependencies": {},
+      "size": 27260127,
+      "sha256": "4d62364c68511f72aabc031298795be7ab721c29424378724b504fdc6fe2b608",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.valley.zip"
+      },
+      "conflicts": {
+        "local.rockport-valley": "*"
+      },
+      "preview": "previews/rockport.valley.jpg"
+    },
+    {
+      "id": "rockport.vegetation",
+      "name": "Rockport Vegetation",
+      "version": "0.3.0",
+      "category": "world",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "Fuller maples, small cedars and flowering bushes around the city.",
+      "license": "CC0-1.0",
+      "dependencies": {},
+      "size": 4769059,
+      "sha256": "bddabf25348df829fc722c1008104ebeb0fe7e410070cf34fefe1599d1260d07",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.vegetation.zip"
+      },
+      "conflicts": {
+        "local.rockport-vegetation": "*"
+      },
+      "preview": "previews/rockport.vegetation.jpg"
+    },
+    {
+      "id": "rockport.walls",
+      "name": "Rockport Wall Weathering",
+      "version": "0.1.0",
+      "category": "world",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "Cracks, stains, posters and graffiti on the city walls.",
+      "license": "CC0-1.0",
+      "dependencies": {},
+      "size": 28049661,
+      "sha256": "e08300960a7a90fbcc45b4ef22d735533fe51511e1ab6844bd472e074c3d4fb6",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.walls.zip"
+      },
+      "conflicts": {
+        "local.rockport-walls": "*"
+      },
+      "preview": "previews/rockport.walls.jpg"
+    },
+    {
+      "id": "rockport.wings-scoops",
+      "name": "Rear Wings and Roof Scoops",
+      "version": "0.1.0",
+      "category": "cars",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "Adds five GT rear wings and eight molded roof scoops to the parts shop.",
+      "license": "CC0-1.0 for our own work. The pieces of game data in it are not ours.",
+      "dependencies": {},
+      "size": 91439441,
+      "sha256": "2be625251ef4a579ca7584e2a2f97fb60f04ac73630bfedc94803b683831556e",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.wings-scoops.zip"
+      },
+      "conflicts": {
+        "local.carrera-arch": "*",
+        "local.rockport-aero": "*",
+        "local.veilside-wings": "*",
+        "local.roof-scoop": "*",
+        "rockport.car-data": "*",
+        "rockport.wings": "*",
+        "rockport.roof-scoops": "*"
+      },
+      "preview": "previews/rockport.wings-scoops.jpg"
+    },
+    {
+      "id": "rockport.woodland",
+      "name": "Autumn Undergrowth",
+      "version": "0.1.0",
+      "category": "world",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "New undergrowth, junipers, bushes and tall grass.",
+      "license": "CC0-1.0 for our own work. The pieces of game data in it are not ours.",
+      "dependencies": {},
+      "size": 35431390,
+      "sha256": "6f1479e7ef84d1d9505fc0630d9019e887f82c77c018ccbb33fe7353a08cad2b",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.woodland.zip"
+      },
+      "conflicts": {
+        "local.rockport-woodland": "*"
+      },
+      "preview": "previews/rockport.woodland.jpg"
     },
     {
       "id": "rockport.world-props",
-      "name": "Roadside Props",
-      "version": "0.2.1",
+      "name": "Cones, Hydrants and Barrels",
+      "version": "0.2.2",
       "category": "world",
       "authors": [
         "meneerprins"
@@ -66,12 +1168,38 @@
       "description": "Detailed traffic cones, hydrants, crash barrels and water barrels.",
       "license": "CC0-1.0",
       "dependencies": {},
-      "package": "packages/rockport.world-props.zip",
-      "size": 6859875,
-      "sha256": "3c9c2483e4bb3e58c2d301c089bac954a9f09825b461310adb7a10fa8fb76e14",
+      "size": 7347919,
+      "sha256": "ccf7f540ac3a6c5968854133ec15bab12ef39245090f11876ccd31aaedbe035a",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.world-props.zip"
+      },
       "conflicts": {
         "local.world-props": "*"
-      }
+      },
+      "preview": "previews/rockport.world-props.jpg"
+    },
+    {
+      "id": "rockport.yards",
+      "name": "Garden and Factory Walls",
+      "version": "0.2.1",
+      "category": "world",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "New walls around gardens, factory yards and the campus.",
+      "license": "CC0-1.0 for our own work. The pieces of game data in it are not ours.",
+      "dependencies": {},
+      "size": 28973920,
+      "sha256": "f3650a38aee7aefa7fd5c0d316ba72d56cd7d56fc426d41b88a9f0acfcf37aa7",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.yards.zip"
+      },
+      "conflicts": {
+        "local.rockport-yards": "*"
+      },
+      "preview": "previews/rockport.yards.jpg"
     }
   ]
 }
