@@ -1,6 +1,6 @@
 # NFS Most Wanted remake: mods
 
-Mods I made for the Most Wanted remake: new trees, props, walls, roads, traffic and police cars for Rockport, a few for Palmont, and some car parts. Every mod is separate, so take only what you like.
+Mods I made for the Most Wanted remake: new trees, props, walls, roads, traffic and police cars for Rockport, a few for Palmont, car parts and vinyls. Every mod is separate, so take only what you like.
 
 The launcher already has this list: open Mods, pick what you want and install it. If the list is not there, paste the link to this repository under Mods. You can also download a zip from Releases and drop it on the Mods window.
 
@@ -102,6 +102,17 @@ You need your own copy of Need for Speed Most Wanted. The Palmont mods also need
 |---|---|---|
 | Rear Wings and Roof Scoops | Adds five GT rear wings and eight molded roof scoops to the parts shop. | 87 MB |
 | HD Blacklist and Police Vinyls | Sharp versions of the vinyls on the Blacklist cars and of the badges, stripes and lettering on the original police cars and helicopter. | 95 MB |
+| Custom Vinyls | Adds 11 choices to Custom Vinyls on 33 cars. Five Nightwave colours, Shatter, Undertow, Faultline and Firecrest, plus two three-colour versions. | 509 MiB |
+| Player Vinyls HD – Europe | Sharper shop vinyls for 17 European cars, from the Punto to the Carrera GT. Keeps the HD Blacklist designs. | 320 MiB |
+| Player Vinyls HD – USA, Japan and Australia | Sharper shop vinyls for 15 American, Japanese and Australian cars, from the Cobalt SS to the Supra. Keeps the HD Blacklist designs. | 305 MiB |
+
+All three vinyl packs work on their own or together, in any order, with the other mods listed here. Tested on v0.1.2. The two Player Vinyls HD downloads cover different cars. They replace each car’s main vinyl file and keep its HD Blacklist artwork. Keep HD Blacklist and Police Vinyls for the BMWs, police markings and body corrections.
+
+- **Europe** covers the 911 Turbo, 911 Carrera S, A3, A4, Carrera GT, Cayman S, Clio, CLK 500, DB9, Elise, Gallardo, Golf GTI, Murciélago, Punto, SL 500, SLR and TT.
+- **USA, Japan and Australia** covers the Cobalt SS, Corvette, CTS, Eclipse GT, Ford GT, GTO, Impreza WRX, IS 300, Lancer Evolution VIII, Monaro, Mustang GT, RX-7, RX-8, Supra and Viper.
+- **Custom Vinyls** uses the second vinyl file on those cars and the racing M3 GTR. Look under Custom Vinyls. Shatter uses Vinyl Color 1 over the car’s paint. Faultline Custom and Firecrest Custom each use three colours. The pack extends the shared car parts list without changing the existing choices. It does not unlock cars.
+
+Player Vinyls HD uses the original PC designs as its source. Five soft or textured designs per car stay at PC resolution. While enabled it takes precedence over other replacements of the same main vinyl files, including imported console vinyls.
 
 ## Police
 
@@ -118,7 +129,7 @@ Not everything here is my own work. Thank you to:
 - **Luca's Moddingstube** and **dax443** for the fire engine.
 - **[SoSi] Benny, [SoSi] Fuchsi and [SoSi] BLM** for the police helicopter.
 - **LunicAura106** for the [upscaled HUD](https://nfsmods.xyz/mod/1096), with thanks to elaymm4 and Ariso.
-- **EA Black Box** for the original game, the car models the pursuit cars are based on and the designs of the Blacklist vinyls and police markings.
+- **EA Black Box** for the original game, the car models the pursuit cars are based on and the shop and Blacklist vinyl designs and police markings.
 - **Poly Haven** and **ambientCG** for free surface scans (CC0).
 
 Did you make something in one of these mods and do you want it removed? Open an issue and I will take it out.

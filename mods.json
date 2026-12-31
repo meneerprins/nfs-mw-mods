@@ -320,6 +320,25 @@
       "preview": "previews/rockport.curbside.jpg"
     },
     {
+      "id": "rockport.custom-vinyls",
+      "name": "Custom Vinyls",
+      "version": "1.0.0",
+      "category": "cars",
+      "authors": [
+        "meneerprins"
+      ],
+      "description": "Adds 11 choices to Custom Vinyls on 33 cars. Five Nightwave colours, Shatter, Undertow, Faultline and Firecrest, plus two three-colour versions.",
+      "license": "CC0-1.0 for our own work. The pieces of game data in it are not ours.",
+      "dependencies": {},
+      "size": 534143418,
+      "sha256": "c31d03445817691c873446517178de557039b1fdbc70551d3f7d9b4d3ab30c92",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.custom-vinyls.zip"
+      },
+      "preview": "previews/rockport.custom-vinyls.jpg"
+    },
+    {
       "id": "rockport.cypress",
       "name": "Rockport Cypresses",
       "version": "0.1.1",
@@ -582,6 +601,46 @@
         "local.rockport-odds": "*"
       },
       "preview": "previews/rockport.odds.jpg"
+    },
+    {
+      "id": "rockport.player-vinyls-hd-europe",
+      "name": "Player Vinyls HD – Europe",
+      "version": "1.0.0",
+      "category": "cars",
+      "authors": [
+        "EA Black Box (original design)",
+        "meneerprins (redrawn)"
+      ],
+      "description": "Sharper shop vinyls for 17 European cars, from the Punto to the Carrera GT. Keeps the HD Blacklist designs.",
+      "license": "No licence of ours. Original design by EA Black Box / Electronic Arts, redrawn for this remake.",
+      "dependencies": {},
+      "size": 335659344,
+      "sha256": "084948baac130c9b29f0d8545c2d76efab287d5038f350245deacc056953cef8",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.player-vinyls-hd-europe.zip"
+      },
+      "preview": "previews/rockport.player-vinyls-hd-europe.jpg"
+    },
+    {
+      "id": "rockport.player-vinyls-hd-pacific",
+      "name": "Player Vinyls HD – USA, Japan and Australia",
+      "version": "1.0.0",
+      "category": "cars",
+      "authors": [
+        "EA Black Box (original design)",
+        "meneerprins (redrawn)"
+      ],
+      "description": "Sharper shop vinyls for 15 American, Japanese and Australian cars, from the Cobalt SS to the Supra. Keeps the HD Blacklist designs.",
+      "license": "No licence of ours. Original design by EA Black Box / Electronic Arts, redrawn for this remake.",
+      "dependencies": {},
+      "size": 320060459,
+      "sha256": "a88be1e4b1bfe7dbf21ea1c30b5a3a69ff13e8081ba112da0211d3655eaea7c8",
+      "release": {
+        "tag": "mods-2026-12",
+        "asset": "rockport.player-vinyls-hd-pacific.zip"
+      },
+      "preview": "previews/rockport.player-vinyls-hd-pacific.jpg"
     },
     {
       "id": "rockport.plazas",
