@@ -363,7 +363,7 @@
     {
       "id": "rockport.estates",
       "name": "Estate Walls and Fences",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "category": "world",
       "authors": [
         "meneerprins"
@@ -371,10 +371,10 @@
       "description": "New estate walls, timber fences and hoardings.",
       "license": "CC0-1.0 for our own work. The pieces of game data in it are not ours.",
       "dependencies": {},
-      "size": 29797877,
-      "sha256": "3215bd8928c93718ffc692838844f598cb03437c0332f794a31d1310fdf865ad",
+      "size": 29798237,
+      "sha256": "508bccfb63ac8cdeb79e3046c01b21555dd6350da92dc7f5b4165772a4bf3f0f",
       "release": {
-        "tag": "mods-2026-12",
+        "tag": "mods-2027-01",
         "asset": "rockport.estates.zip"
       },
       "conflicts": {
@@ -407,7 +407,7 @@
     {
       "id": "rockport.fences",
       "name": "Rockport Fences and Tunnels",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "category": "world",
       "authors": [
         "meneerprins"
@@ -415,10 +415,10 @@
       "description": "New railings, boundary walls and tunnel details.",
       "license": "CC0-1.0 for our own work. The pieces of game data in it are not ours.",
       "dependencies": {},
-      "size": 17898706,
-      "sha256": "cd357566c78bbe9efcc56193912a20e97732f9ada909b987f63624ef3e7e3815",
+      "size": 17897688,
+      "sha256": "2c7fe3a5237b7b714ec7d0c28e59e52b5fdfcd76c35aa7d4e54bf79b16bb17b7",
       "release": {
-        "tag": "mods-2026-12",
+        "tag": "mods-2027-01",
         "asset": "rockport.fences.zip"
       },
       "conflicts": {
@@ -517,7 +517,7 @@
     {
       "id": "rockport.harbor",
       "name": "Harbor Scenery",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "category": "world",
       "authors": [
         "meneerprins"
@@ -525,10 +525,10 @@
       "description": "New towers and street objects around the harbor.",
       "license": "CC0-1.0 for our own work. The pieces of game data in it are not ours.",
       "dependencies": {},
-      "size": 21686212,
-      "sha256": "58b6673eedba3a7a89513da5ad5c3b2069ce05b2b661b3eb2f7c8290f869b920",
+      "size": 21688554,
+      "sha256": "4a4ebb4088aaf80cdb9cc24996a89ca809519482c95b2282605f3a48e73ec952",
       "release": {
-        "tag": "mods-2026-12",
+        "tag": "mods-2027-01",
         "asset": "rockport.harbor.zip"
       },
       "conflicts": {
@@ -561,7 +561,7 @@
     {
       "id": "rockport.ironwork",
       "name": "Bridge and Prison Details",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "category": "world",
       "authors": [
         "meneerprins"
@@ -569,10 +569,10 @@
       "description": "New bridges, pipe crossings, pennants and prison walls.",
       "license": "CC0-1.0 for our own work. The pieces of game data in it are not ours.",
       "dependencies": {},
-      "size": 14582704,
-      "sha256": "5ea93225306dfa213a1a90e99cfa8cb8290dc2e4845d8bf5344572d66bba58e7",
+      "size": 14581577,
+      "sha256": "8869d247308693d9122d50ac294f801de381b965f5128e31846879f7638bee0d",
       "release": {
-        "tag": "mods-2026-12",
+        "tag": "mods-2027-01",
         "asset": "rockport.ironwork.zip"
       },
       "conflicts": {
@@ -583,7 +583,7 @@
     {
       "id": "rockport.odds",
       "name": "Yard and Roadside Props",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "category": "world",
       "authors": [
         "meneerprins"
@@ -591,10 +591,10 @@
       "description": "New small objects in yards and along the roads.",
       "license": "CC0-1.0 for our own work. The pieces of game data in it are not ours.",
       "dependencies": {},
-      "size": 22201817,
-      "sha256": "2c89ea81ecb9dd0af5f51b1f2e7ac57a4cc79f41cfe8082702cc1cb76f4be4fb",
+      "size": 22202257,
+      "sha256": "7c11cdf384ebac02f353107e25106179d7f51ea3e7587dd58c60ad2afd32cb7a",
       "release": {
-        "tag": "mods-2026-12",
+        "tag": "mods-2027-01",
         "asset": "rockport.odds.zip"
       },
       "conflicts": {
@@ -740,7 +740,7 @@
     {
       "id": "rockport.rails",
       "name": "Roadside Barriers",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "category": "world",
       "authors": [
         "meneerprins"
@@ -748,10 +748,10 @@
       "description": "New guard rails and concrete barriers along the roads.",
       "license": "CC0-1.0",
       "dependencies": {},
-      "size": 18027636,
-      "sha256": "fef74041b61c39d8ff2f240ed9233188bee85ecfb086b8709d9ecf38693d3ec2",
+      "size": 18020698,
+      "sha256": "72d305e3fc6d173507f7457df7148b1053813f735dae7981df51d9b95e016c5f",
       "release": {
-        "tag": "mods-2026-12",
+        "tag": "mods-2027-01",
         "asset": "rockport.rails.zip"
       },
       "conflicts": {
@@ -828,7 +828,7 @@
     {
       "id": "rockport.shelters",
       "name": "Bus Shelters and Plaza Lights",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "category": "world",
       "authors": [
         "meneerprins"
@@ -836,10 +836,10 @@
       "description": "New bus shelters, plaza lamps and lane signals.",
       "license": "CC0-1.0 for our own work. The pieces of game data in it are not ours.",
       "dependencies": {},
-      "size": 9009295,
-      "sha256": "163cd821b90317e1a4caf318b3ee79fe46534013781768d9788d4b63e81ed388",
+      "size": 9000394,
+      "sha256": "b5972ee0c36e798283620ba0cad47106dda2cdc799add80a60c650d8cc8492d9",
       "release": {
-        "tag": "mods-2026-12",
+        "tag": "mods-2027-01",
         "asset": "rockport.shelters.zip"
       },
       "conflicts": {
@@ -872,7 +872,7 @@
     {
       "id": "rockport.signs",
       "name": "Rockport Road Signs",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "category": "world",
       "authors": [
         "meneerprins"
@@ -880,10 +880,10 @@
       "description": "New road signs with posts and thickness.",
       "license": "CC0-1.0 for our own work. The pieces of game data in it are not ours.",
       "dependencies": {},
-      "size": 6289364,
-      "sha256": "434473facdca0522311602e20eb52f2bcdf656ed5e3ed10a3d5942a0ee067498",
+      "size": 6289446,
+      "sha256": "61eb7a8fa0c4113e23646fd8d1788b9196e1d90906db0fa32981763cc4365707",
       "release": {
-        "tag": "mods-2026-12",
+        "tag": "mods-2027-01",
         "asset": "rockport.signs.zip"
       },
       "conflicts": {
@@ -1197,7 +1197,7 @@
     {
       "id": "rockport.woodland",
       "name": "Autumn Undergrowth",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "world",
       "authors": [
         "meneerprins"
@@ -1205,10 +1205,10 @@
       "description": "New undergrowth, junipers, bushes and tall grass.",
       "license": "CC0-1.0 for our own work. The pieces of game data in it are not ours.",
       "dependencies": {},
-      "size": 35431390,
-      "sha256": "6f1479e7ef84d1d9505fc0630d9019e887f82c77c018ccbb33fe7353a08cad2b",
+      "size": 35408989,
+      "sha256": "7bb78645b712e225ba2cc4517042abc442054ee9936d658029ca9fc192221a8c",
       "release": {
-        "tag": "mods-2026-12",
+        "tag": "mods-2027-01",
         "asset": "rockport.woodland.zip"
       },
       "conflicts": {
@@ -1241,7 +1241,7 @@
     {
       "id": "rockport.yards",
       "name": "Garden and Factory Walls",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "category": "world",
       "authors": [
         "meneerprins"
@@ -1249,10 +1249,10 @@
       "description": "New walls around gardens, factory yards and the campus.",
       "license": "CC0-1.0 for our own work. The pieces of game data in it are not ours.",
       "dependencies": {},
-      "size": 28973920,
-      "sha256": "f3650a38aee7aefa7fd5c0d316ba72d56cd7d56fc426d41b88a9f0acfcf37aa7",
+      "size": 28970925,
+      "sha256": "e7774e1a3412172d5dd2df9e9171d21cd91dcc3e4a730f063120252b58ff8b4b",
       "release": {
-        "tag": "mods-2026-12",
+        "tag": "mods-2027-01",
         "asset": "rockport.yards.zip"
       },
       "conflicts": {
